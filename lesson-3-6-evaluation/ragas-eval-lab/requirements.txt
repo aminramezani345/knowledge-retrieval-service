@@ -1,0 +1,7 @@
+sentence-transformers
+numpy
+chromadb
+rank-bm25
+google-generativeai
+python-dotenv
+pytest

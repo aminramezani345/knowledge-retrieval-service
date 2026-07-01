@@ -1,0 +1,33 @@
+HEART FAILURE MANAGEMENT GUIDELINES
+
+Section 1: Diagnosis
+Heart failure is diagnosed based on clinical symptoms and signs,
+supported by investigations. The cardinal symptoms are dyspnea,
+fatigue, and fluid retention. Echocardiography is the key diagnostic
+tool, providing information on ejection fraction, wall motion, and
+valve function. BNP or NT-proBNP levels support the diagnosis and
+correlate with severity. A level above 400 pg/mL strongly suggests
+heart failure.
+
+Section 2: Pharmacological Treatment
+ACE inhibitors or ARBs are recommended for all patients with HFrEF
+(EF < 40%) to reduce mortality and hospitalisation. Target doses
+should be achieved where tolerated. Beta-blockers (carvedilol,
+metoprolol succinate, bisoprolol) reduce mortality by 34% and should
+be initiated when the patient is euvolemic. Mineralocorticoid
+receptor antagonists (spironolactone, eplerenone) reduce mortality
+in NYHA class II-IV patients. SGLT2 inhibitors (dapagliflozin,
+empagliflozin) are now recommended for all HFrEF patients regardless
+of diabetes status, reducing hospitalisation by 25%.
+
+Section 3: Device Therapy
+ICD implantation is recommended for patients with EF < 35% on
+optimal medical therapy for at least 3 months. CRT is indicated for
+patients with EF < 35%, LBBB morphology, and QRS > 150ms. Both
+devices should be considered only after adequate medical optimisation.
+
+Section 4: Monitoring
+Patients should be monitored every 3-6 months. Key parameters:
+weight (daily at home), BNP trend, renal function, electrolytes,
+and heart rate. Telemonitoring reduces hospitalisation by 20% in
+selected patients. Target heart rate < 70 bpm on beta-blocker therapy.
